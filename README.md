@@ -5,7 +5,7 @@ max-stable processes on regular two-dimensional grids.
 
 ## Fractional Brownian fields
 
-To check the field simulation, we compare the empirical semivariogram
+To check the field simulation, compare the empirical semivariogram
 with the theoretical semivariogram at selected distances between sites.
 
 - [`fBF_SimulationFunction.R`](fractional-brownian-field/fBF_SimulationFunction.R)
