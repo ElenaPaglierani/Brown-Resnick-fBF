@@ -14,9 +14,10 @@ with the theoretical semivariogram at selected distances between sites.
   simulates 1,000 fields and prints the empirical and theoretical
   semivariogram values for selected pairs of sites.
 - [`fBF_Semivariogram_SimulationCheck.R`](fractional-brownian-field/fBF_Semivariogram_SimulationCheck.R)
-  repeats the experiment 100 times, with 1,000 fields per repetition.
-  Each boxplot shows the estimates for one pair of sites. The red point
-  marks the theoretical value around which the estimates should be centred.
+  repeats the experiment 100 times. Each repetition averages over 1,000
+  simulated fields to obtain one semivariogram estimate per pair of sites.
+  Each boxplot shows the 100 estimates for one pair, with the theoretical
+  value marked in red.
 
 ## Brown–Resnick processes
 
