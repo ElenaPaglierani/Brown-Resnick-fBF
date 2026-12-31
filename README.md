@@ -39,4 +39,4 @@ the file path shown above. For the Brown–Resnick checks, install `car` with
 ## References
 
 - Kroese and Botev (2015), *Spatial Process Simulation*. [DOI](https://doi.org/10.1007/978-3-319-10064-7_12)
-- Oesting and Strokorb (2022), *A Comparative Tour through the Simulation Algorithms for Max-Stable Processes*. The threshold-stopping routines are adapted from their GNU GPL v3 code. [DOI](https://doi.org/10.1214/20-STS820) · [Code and licence](https://github.com/Oesting/Comparative-tour-through-simulation-algorithms-for-max-stable-processes)
+- Oesting and Strokorb (2022), *A Comparative Tour through the Simulation Algorithms for Max-Stable Processes*. The threshold-stopping routines are adapted from their code. [DOI](https://doi.org/10.1214/20-STS820) · [Code and licence](https://github.com/Oesting/Comparative-tour-through-simulation-algorithms-for-max-stable-processes)
